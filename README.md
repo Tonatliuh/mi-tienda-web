@@ -1,6 +1,6 @@
 # Jesus Romero Store · Videojuegos
 
-Tienda estática para Venezuela con **135 productos**: PS4, PS5, Nintendo Switch, Switch 2, accesorios y relojes. Catálogo interactivo, carrito local, precios en dólares americanos (USD) y pedido por WhatsApp. Sin backend, sin build y sin dependencias de producción.
+Tienda estática para Venezuela con **140 productos**: PS4, PS5, Nintendo Switch, Switch 2, accesorios y relojes. Catálogo interactivo, carrito local, precios en dólares americanos (USD) y pedido por WhatsApp. Sin backend, sin build y sin dependencias de producción.
 
 ## Catálogo actual
 

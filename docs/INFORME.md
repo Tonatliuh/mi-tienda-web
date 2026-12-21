@@ -5,7 +5,7 @@
 
 ## Resumen
 
-Se reemplazó la tienda de tarjetas HTML hardcodeadas por una tienda data-driven de una sola página. El catálogo final tiene **135 productos** (antes 121), **15 nuevos**, **9 precios a consultar** y **135/135 portadas locales en WebP**. Se corrigieron nombres, duplicados y una plataforma mal asignada. Se añadió búsqueda, filtros, orden, carrito persistente, precios en dólares americanos y pedido por WhatsApp.
+Se reemplazó la tienda de tarjetas HTML hardcodeadas por una tienda data-driven de una sola página. El catálogo final tiene **140 productos** (antes 121), **15 nuevos**, **9 precios a consultar** y **140/140 portadas locales en WebP**. Se corrigieron nombres, duplicados y una plataforma mal asignada. Se añadió búsqueda, filtros, orden, carrito persistente, precios en dólares americanos y pedido por WhatsApp.
 
 ## 1. Punto de partida
 
@@ -34,7 +34,7 @@ Se reemplazó la tienda de tarjetas HTML hardcodeadas por una tienda data-driven
 | Switch | 34 |
 | PS4 | 44 |
 | PS5 | 43 |
-| Accesorios | 4 |
+| Accesorios | 9 |
 | Relojes | 5 |
 | **Total** | **135** |
 
@@ -141,7 +141,7 @@ Se reemplazó la tienda de tarjetas HTML hardcodeadas por una tienda data-driven
 |---|---|
 | `index.html` | Estructura, metadatos, hero, catálogo, carrito y footer |
 | `config.js` | WhatsApp, horarios y datos de contacto |
-| `productos.js` | Catálogo de 135 productos y categorías |
+| `productos.js` | Catálogo de 140 productos y categorías |
 | `assets/css/styles.css` | Diseño completo y responsive |
 | `assets/js/app.js` | Filtros, carrito, diálogo y WhatsApp |
 | `assets/img/products/` | 135 portadas WebP |
