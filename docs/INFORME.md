@@ -34,7 +34,7 @@ Se reemplazó la tienda de tarjetas HTML hardcodeadas por una tienda data-driven
 | Switch | 34 |
 | PS4 | 44 |
 | PS5 | 43 |
-| Accesorios | 9 |
+| Accesorios | 4 |
 | Relojes | 5 |
 | **Total** | **135** |
 
