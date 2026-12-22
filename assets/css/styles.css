@@ -935,6 +935,7 @@ textarea {
   right: 10px;
   background: linear-gradient(120deg, #7c6cff, #22d3ee);
   color: #06101d;
+  z-index: 2;
 }
 
 .etiqueta--consultar {
@@ -944,6 +945,7 @@ textarea {
   background: rgba(120, 88, 9, 0.42);
   color: #fde68a;
   backdrop-filter: blur(6px);
+  z-index: 2;
 }
 
 .producto__info {

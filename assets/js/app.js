@@ -210,7 +210,7 @@
 
     return '<article class="producto" data-id="' + esc(p.id) + '">' +
       '<div class="producto__media">' +
-        '<img src="' + esc(p.imagen) + '" alt="' + esc(p.alt || p.nombre) + '" width="' + (p.w || 300) + '" height="' + (p.h || 400) + '" loading="lazy" decoding="async">' +
+        '<img src="' + esc(p.imagen) + '" alt="' + esc(p.alt || p.nombre) + '" loading="lazy" decoding="async">' +
         '<span class="producto__plataforma">' + esc(p.plataforma) + '</span>' +
         badgeNuevo + badgeConsultar +
       '</div>' +
@@ -327,7 +327,7 @@
 
   function filaCarrito(p, q) {
     return '<div class="carrito-item" data-id="' + esc(p.id) + '">' +
-      '<img class="carrito-item__img" src="' + esc(p.imagen) + '" alt="" width="56" height="72" loading="lazy" decoding="async">' +
+      '<img class="carrito-item__img" src="' + esc(p.imagen) + '" alt="" loading="lazy" decoding="async">' +
       '<div class="carrito-item__datos">' +
         '<p class="carrito-item__nombre">' + esc(p.nombre) + '</p>' +
         '<p class="carrito-item__meta">' + esc(p.plataforma) + ' · ' + fmtUSD(p.precio) + ' c/u</p>' +
